@@ -71,6 +71,22 @@ execution, shell cells, variables, and a headless TUI run-all.
 
 MIT © 2026 Perseu ([chambtai-sys](https://github.com/chambtai-sys))
 
+## Comparison
+
+| | Kolab 📓 | Google Colab | Jupyter Notebook |
+|---|---|---|---|
+| Interface | Terminal TUI | Web app | Web app |
+| Runs | Locally, your machine | Google cloud | Local / server |
+| GPU | Your hardware | Free cloud GPU (limits) | Your hardware |
+| Setup | `pip install textual` | Google account | pip + browser |
+| Offline | Yes | No | Yes |
+| Files | `.ipynb` + `.kolab.json` | Drive `.ipynb` | `.ipynb` |
+| Collaboration | Git | Real-time sharing | Limited |
+| Keyboard-first | Yes | Partial | Partial |
+| Cost | Free, MIT | Free tier + Pro | Free |
+
+Kolab trades cloud GPUs for a fast, offline, keyboard-first notebook that lives in your terminal.
+
 ## Contributors
 
 [![Contributors](https://contrib.rocks/image?repo=chambtai-sys/Kolab)](https://github.com/chambtai-sys/Kolab/graphs/contributors)

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "kolab"
+version = "0.1.0"
+description = "Kolab — a Colab alternative that is a TUI instead of a web app"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["textual>=0.80"]
+[project.scripts]
+kolab = "kolab.app:main"
+[tool.setuptools]
+packages = ["kolab"]

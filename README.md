@@ -70,3 +70,9 @@ execution, shell cells, variables, and a headless TUI run-all.
 ## License
 
 MIT © 2026 Perseu ([chambtai-sys](https://github.com/chambtai-sys))
+
+## Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=chambtai-sys/Kolab)](https://github.com/chambtai-sys/Kolab/graphs/contributors)
+
+Made by [Perseu](https://github.com/chambtai-sys) with Pika 🐾 (PawOps).
